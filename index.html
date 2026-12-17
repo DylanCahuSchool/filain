@@ -4,7 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Présentation du Livre</title>
+    <meta name="description"
+        content="Découvrez Filaïn, Sira et le clan du Triskell dans l'univers imaginé par Mars Cahu.">
+    <meta name="theme-color" content="#166534">
+    <meta property="og:title" content="Filaïn - Présentation du livre">
+    <meta property="og:description"
+        content="Découvrez Filaïn, Sira et le clan du Triskell dans l'univers imaginé par Mars Cahu.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/FilaïnNamed.png">
+    <title>Filaïn - Présentation du livre</title>
+    <link rel="icon" href="images/blackTriskell.png" type="image/png">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap"
         rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -59,10 +68,10 @@
     <div id="presentation" class="max-w-3xl mx-auto py-12 px-4 bg-white/90 md:bg-white/80 shadow-xl rounded-xl mt-8">
         <!-- Présentation générale -->
         <div  class="flex flex-col items-center mb-10">
-            <h1 class="text-4xl font-extrabold mb-2 font-display text-black">Aux cotés de Filaïn et Sira, entrez
+            <h1 class="text-4xl font-extrabold mb-2 font-display text-black">Aux côtés de Filaïn et Sira, entrez
                 dans la légende.</h1>
             <img src="images/FilaïnNamed.png" alt="Couverture du livre"
-                class="w-96 h-120 object-cover rounded-lg shadow-md mb-6">
+                class="w-96 max-w-full h-auto object-cover rounded-lg shadow-md mb-6">
             <p class="text-gray-600 mb-6 text-center text-justify text-lg">
                 Filaïn est un garçon de ferme qui a la particularité d'être un mage aux pouvoirs limités. Il entend bien
                 vivre une vie tranquille avec sa sœur Sira et utiliser ses pouvoirs afin de faire prospérer son village.
@@ -81,7 +90,7 @@
 
         <!-- Extraits et personnages -->
         <h3 class="text-2xl font-bold text-black mb-6 font-display text-center">Des personnages aux
-            histoires développée.</h3>
+            histoires développées.</h3>
         <p class="text-gray-600 mb-6 text-center text-justify text-lg">En plus des deux personnages principaux, Filaïn
             et Sira, le livre introduit quatre autres personnages, formant le clan du Triskell.
             Chaque personnage a son histoire. Chacune de ces aventures est une pierre apportée à l'édifice qu'est la
@@ -135,17 +144,17 @@
             <img src="images/moi.png" alt="Auteur Mars Cahu"
                 class="w-32 h-32 object-cover rounded-full border-4 border-green-500 mb-4 shadow mx-auto">
             <p class="text-gray-600 mb-3  text-justify">
-                Je m'appelle Mars. Je suis musicien à mes heures perdues et travail dans l'informatique depuis 7 ans.
-                J'ai, depuis déjà plus de 8 ans, l'histoire du Triskell en tête. J'ai récemment commencé à avoir des
+                Je m'appelle Mars. Je suis musicien à mes heures perdues et travaille dans l'informatique depuis
+                <span id="experience-years"></span> ans.
+                J'ai, depuis déjà plus de <span id="livre-years"></span>  ans, l'histoire du Triskell en tête. J'ai récemment commencé à avoir des
                 images de Filaïn et de Sira afin de vous découvrir cette histoire. Puissiez-vous, vous aussi, avoir ces
                 images lorsque vous lirez mon livre.</p>
 
             <p class="text-gray-600">Amicalement,</p>
             <p class="text-gray-600 mb-6">Mars.</p>
-            </p>
             <p class="text-gray-600 text-center">
                 Suivez moi sur <a href="https://www.instagram.com/mars_cahu/"
-                    class="text-blue-600 hover:underline">Instagram</a> pour suivre l'avancé du livre.
+                    class="text-blue-600 hover:underline">Instagram</a> pour suivre l'avancée du livre.
             </p>
         </div>
     </div>
@@ -193,10 +202,18 @@
             </div>
 
             <div class="border-t border-gray-700 mt-8 pt-8 text-center">
-                <p class="text-gray-300">&copy; 2025 Filaïn. Tous droits réservés.</p>
+                <p class="text-gray-300">&copy; 2026 Filaïn. Tous droits réservés.</p>
             </div>
         </div>
     </footer>
+    <script>
+        const startYear = 2018;
+        const experienceYears = new Date().getFullYear() - startYear;
+        document.getElementById('experience-years').textContent = experienceYears;
+        const livreStartYear = 2019;
+        const livreYears = new Date().getFullYear() - livreStartYear;
+        document.getElementById('livre-years').textContent = livreYears;
+    </script>
 </body>
 
 </html>
